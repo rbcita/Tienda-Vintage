@@ -1,0 +1,292 @@
+/* =========================================
+   Estilos Generales y Fondo 
+   ========================================= */
+body, .App {
+  background-color: #e9dadd !important;
+  color: #5c4a4d !important; 
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  min-height: 100vh;
+  width: 100%;
+}
+
+.App {
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  padding-top: 40px; 
+  padding-bottom: 60px; 
+  box-sizing: border-box;
+}
+
+/* =========================================
+   Títulos
+   ========================================= */
+h1, h2 {
+  text-align: center; 
+  width: 100%;
+  color: #b56576 !important; 
+}
+
+h1 {
+  margin-top: 0;
+  margin-bottom: 5px;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+h2 {
+  font-weight: 500;
+  margin-bottom: 20px;
+  margin-top: 30px; 
+  font-size: 24px;
+}
+
+/* =========================================
+   Encabezado
+   ========================================= */
+.encabezado-centrado {
+  display: flex;
+  flex-direction: column; 
+  align-items: center;    
+  margin-bottom: 10px;
+  text-align: center;
+  width: 100%;
+}
+
+/* =========================================
+   Navbar
+   ========================================= */
+.navbar-vintage {
+  display: flex;
+  gap: 12px;
+  margin: 15px 0 10px 0;
+}
+
+.nav-link-vintage {
+  padding: 8px 20px;
+  border-radius: 20px;
+  border: 1px solid #d88c9a;
+  color: #5c4a4d !important;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.nav-link-vintage:hover {
+  background-color: #f1d9dc;
+}
+
+.nav-link-vintage-activo {
+  background-color: #dfb4ba !important;
+  color: #ffffff !important;
+}
+
+/* =========================================
+   Tarjetas de lista (usuarios, productos, pedidos)
+   ========================================= */
+.item-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: center;
+}
+
+.item-card-acciones {
+  display: flex;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.btn-editar,
+.btn-eliminar {
+  border: none;
+  border-radius: 14px;
+  padding: 6px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-editar {
+  background-color: #cfe0c3 !important;
+  color: #3c5a35 !important;
+}
+
+.btn-editar:hover {
+  background-color: #b7d1a6 !important;
+}
+
+.btn-eliminar {
+  background-color: #e3a5a5 !important;
+  color: #5c1f1f !important;
+}
+
+.btn-eliminar:hover {
+  background-color: #d68787 !important;
+}
+
+.detalle-pedido {
+  font-size: 13px;
+  color: #7a6467;
+  margin: 2px 0;
+}
+
+.select-vintage {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #d88c9a !important;
+  border-radius: 8px;
+  background-color: #ffffff !important;
+  color: #5c4a4d !important;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.fila-item-pedido {
+  display: flex;
+  gap: 8px;
+  width: 100%;
+  margin-bottom: 10px;
+  align-items: center;
+}
+
+/* =========================================
+   Tarjeta de Formulario 
+   ========================================= */
+.formulario-card {
+  background-color: #ffffff !important; 
+  border: 1px solid #eef1e6;
+  border-radius: 16px;
+  padding: 25px 30px;
+  width: 100%;
+  max-width: 380px; 
+  margin: 10px 0 20px 0; 
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-bottom: 15px;
+  width: 100%;
+}
+
+.campo label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #5c4a4d !important;
+  margin-bottom: 5px;
+}
+
+.input-vintage {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #d88c9a !important; 
+  border-radius: 8px;
+  background-color: #ffffff !important;
+  color: #5c4a4d !important;
+  font-size: 14px;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.3s ease;
+}
+
+.input-vintage:focus {
+  border-color: #c57685 !important;
+  box-shadow: 0 0 5px rgba(216, 140, 154, 0.3);
+}
+
+/* =========================================
+   Botón Guardar
+   ========================================= */
+.btn-vintage {
+  background-color: #dfb4ba !important; 
+  color: #5c4a4d !important;
+  border: 1px solid #ce9ea5 !important;
+  padding: 10px 30px;
+  border-radius: 20px; 
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 10px;
+}
+
+.btn-vintage:hover {
+  background-color: #ce9ea5 !important; 
+  color: #ffffff !important;
+  transform: translateY(-2px); 
+}
+
+/* =========================================
+   Lista de Usuarios (Abajo)
+   ========================================= */
+ul {
+  list-style-type: none !important; 
+  padding: 0 !important; 
+  margin: 0 auto !important; 
+  width: 100%;
+  display: flex; 
+  flex-direction: column;
+  align-items: center;
+}
+
+li {
+  background-color: #f1f4e8 !important; 
+  color: #5c4a4d !important; 
+  margin: 8px 0; 
+  padding: 15px 20px;
+  border-radius: 8px;
+  width: 100%;
+  max-width: 400px; 
+  border: 1px solid #e2e6d8;
+  box-shadow: 1px 3px 8px rgba(0,0,0,0.03);
+  text-align: center; 
+  font-weight: 500;
+  box-sizing: border-box;
+}
+/* =========================================
+   Banner de cotización (API externa)
+   ========================================= */
+.cotizacion-banner {
+  background-color: #f1f4e8;
+  border: 1px solid #d88c9a;
+  border-radius: 8px;
+  padding: 10px 16px;
+  margin-bottom: 15px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.cotizacion-banner-error {
+  background-color: #fbe9e7;
+  border-color: #b3261e;
+  color: #b3261e !important;
+}
+
+.cotizacion-fuente {
+  font-size: 12px;
+  opacity: 0.7;
+}
+.logo-vintage {
+  width: 50px; 
+  height: 50px;
+  border-radius: 50%; /* Hace que el logo sea un círculo perfecto */
+  object-fit: cover;
+  border: 2px solid #d88c9a; /* Un bordecito rosa para que combine */
+}
+.logo-principal {
+  width: 90px; 
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #d88c9a; 
+  margin-bottom: 10px; /* Separa un poco el logo del título de abajo */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05); /* Sombra suave para que resalte */
+}

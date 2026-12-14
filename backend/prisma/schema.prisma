@@ -1,0 +1,49 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Usuario {
+  id       Int      @id @default(autoincrement())
+  nombre   String
+  correo   String   @unique
+  password String   // Hash de la contraseña (bcrypt). Nunca se guarda en texto plano.
+  rol      String   @default("user") // "user" | "admin"
+  pedidos  Pedido[] // Relación 1:N -> un usuario puede tener varios pedidos
+}
+
+model Producto {
+  id       Int             @id @default(autoincrement())
+  nombre   String
+  precio   Float
+  stock    Int             @default(0)
+  detalles DetallePedido[] // Un producto puede aparecer en varios detalles de pedido
+}
+
+model Pedido {
+  id        Int             @id @default(autoincrement())
+  fecha     DateTime        @default(now())
+  estado    String          @default("pendiente") // pendiente | enviado | completado | cancelado
+
+  usuarioId Int
+  usuario   Usuario         @relation(fields: [usuarioId], references: [id])
+
+  detalles  DetallePedido[] // Relación N:N con Producto a través de esta tabla intermedia
+}
+
+// Tabla intermedia: implementa la relación muchos a muchos entre Pedido y Producto
+model DetallePedido {
+  id             Int      @id @default(autoincrement())
+  cantidad       Int
+  precioUnitario Float
+
+  pedidoId       Int
+  pedido         Pedido   @relation(fields: [pedidoId], references: [id], onDelete: Cascade)
+
+  productoId     Int
+  producto       Producto @relation(fields: [productoId], references: [id])
+}
